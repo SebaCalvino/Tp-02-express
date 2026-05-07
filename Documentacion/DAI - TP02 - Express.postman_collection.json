@@ -1,0 +1,351 @@
+{
+  "info": {
+    "_postman_id": "1d910d20-5594-4287-a8e3-5582e6047aed",
+    "name": "DAI - TP02 - Express",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54578003",
+    "_collection_link": "https://go.postman.co/collection/54578003-1d910d20-5594-4287-a8e3-5582e6047aed?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "pt1",
+      "item": [
+        {
+          "name": "1",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "2",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/saludar/Pablo",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "saludar",
+                "Pablo"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "3",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/validarfecha/2024/04/25",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "validarfecha",
+                "2024",
+                "04",
+                "25"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "3.1",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/validarfecha/2024/13/40",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "validarfecha",
+                "2024",
+                "13",
+                "40"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Matematica",
+      "item": [
+        {
+          "name": "1",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/matematica/sumar?n1=20&n2=30",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "matematica",
+                "sumar"
+              ],
+              "query": [
+                {
+                  "key": "n1",
+                  "value": "20"
+                },
+                {
+                  "key": "n2",
+                  "value": "30"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "1.1",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/matematica/dividir?n1=10&n2=0",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "matematica",
+                "dividir"
+              ],
+              "query": [
+                {
+                  "key": "n1",
+                  "value": "10"
+                },
+                {
+                  "key": "n2",
+                  "value": "0"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Omdb",
+      "item": [
+        {
+          "name": "1",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/omdb/searchbypage?search=Batman&p=1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "omdb",
+                "searchbypage"
+              ],
+              "query": [
+                {
+                  "key": "search",
+                  "value": "Batman"
+                },
+                {
+                  "key": "p",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "2",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/omdb/searchcomplete?search=Shrek",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "omdb",
+                "searchcomplete"
+              ],
+              "query": [
+                {
+                  "key": "search",
+                  "value": "Shrek"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "3",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/omdb/getbyomdbid?imdbID=tt0089927",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "omdb",
+                "getbyomdbid"
+              ],
+              "query": [
+                {
+                  "key": "imdbID",
+                  "value": "tt0089927"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Alumno",
+      "item": [
+        {
+          "name": "1",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/alumnos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "alumnos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "2",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/alumnos/22888444",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "alumnos",
+                "22888444"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "3",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"username\": \"Monica Gaduro\",\r\n  \"dni\": \"11222333\",\r\n  \"edad\": 25\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/alumnos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "alumnos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "4",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"dni\": \"11222333\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/alumnos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "alumnos"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
